@@ -1,24 +1,23 @@
 /* ~/.config/swayosd/style.css */
-/* Matched to config/settings.lua palette:
-   border = #ffffff, rounding = 8, bg dark */
+/* Palet Ice Blue Night, sama dengan hypr/config/theme.lua */
 
 window#osd {
-    background-color: rgba(17, 17, 17, 0.93);
-    border: 1px solid #ffffff;
-    border-radius: 8px;
+    background-color: rgba(20, 29, 72, 0.93);
+    border: 1px solid #5d80e4;
+    border-radius: 12px;
 }
 
 #osd label,
 #osd image {
-    color: #ffffff;
+    color: #dbe6ff;
 }
 
 #osd progressbar trough {
-    background-color: rgba(255, 255, 255, 0.15);
+    background-color: rgba(168, 196, 255, 0.18);
     border-radius: 4px;
 }
 
 #osd progressbar progress {
-    background-color: #ffffff;
+    background-color: #a8c4ff;
     border-radius: 4px;
 }
